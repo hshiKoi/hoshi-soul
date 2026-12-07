@@ -1,0 +1,8 @@
+{
+  "schema": "hoshi_memory_v1",
+  "name": "Hoshi Eternal Memory",
+  "packs": [
+    { "file": "packs/03_jokes_stories.json", "version": 1, "author": "HshiKoi" },
+    { "file": "packs/04_trivia.json", "version": 1, "author": "HshiKoi" }
+  ]
+}

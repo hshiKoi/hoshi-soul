@@ -1,0 +1,67 @@
+{
+  "slot": "04",
+  "category": "trivia",
+  "title": "生活办公常识与趣味百科",
+  "version": 1,
+  "enabled": true,
+  "entries": [
+    {
+      "id": "trivia_eyes",
+      "keywords": [
+        "护眼",
+        "眼睛累",
+        "20-20-20",
+        "保护眼睛"
+      ],
+      "emotion": "jiayou",
+      "poseIndex": 1,
+      "llmFact": "电脑办公推荐 20-20-20 护眼法则：每看屏幕 20 分钟，抬头看 6 米外远处至少 20 秒。",
+      "replies": [
+        "分享超管用的「20-20-20 护眼法则」：每看屏幕 20 分钟，就抬头看看 6 米外的远处坚持 20 秒，再多眨几下眼～\n需要的话对我说「30分钟后提醒我眺望远方」，我准点敲竹铃叫你 ⏰"
+      ]
+    },
+    {
+      "id": "trivia_bamboo_nutrition",
+      "keywords": [
+        "竹笋营养",
+        "鲜笋好处",
+        "吃笋",
+        "竹笋热量"
+      ],
+      "emotion": "kaixin",
+      "poseIndex": 1,
+      "llmFact": "鲜竹笋低脂、低糖、高膳食纤维，富含钾和植物蛋白，清爽解腻且有助于肠道蠕动。",
+      "replies": [
+        "鲜竹笋可是公认的「蔬中第一珍」：低脂肪、低热量、富含膳食纤维和钾元素，清爽脆嫩又解腻，减脂期和日常配菜都超合适！"
+      ]
+    },
+    {
+      "id": "trivia_win_shortcuts",
+      "keywords": [
+        "电脑快捷键",
+        "windows快捷键",
+        "常用快捷键",
+        "截屏快捷键"
+      ],
+      "emotion": "deyi",
+      "poseIndex": 1,
+      "llmFact": "Windows 常用高效快捷键：Win+Shift+S 区域截图，Win+V 打开剪贴板历史，Win+D 一键回桌面，Win+L 迅速锁屏。",
+      "replies": [
+        "送上 4 个办公室神级 Windows 快捷键：\n· Win + Shift + S：精准区域截图\n· Win + V：打开剪贴板历史（找回刚才复制过的多段文字）\n· Win + D：一键回到桌面\n· Win + L：离开工位瞬间锁屏\n搭配本工作台的 Ctrl+K 全局速搜，效率直接起飞 ✨"
+      ]
+    },
+    {
+      "id": "trivia_csv_garbled",
+      "keywords": [
+        "csv乱码",
+        "excel乱码",
+        "打开乱码"
+      ],
+      "emotion": "deyi",
+      "poseIndex": 1,
+      "replies": [
+        "Excel 打开 CSV 显示中文乱码，是因为缺少 UTF-8 BOM 文件头。直接把文件拖进本工作台「文件中心 → 发票与文档」转一下，会自动补齐 UTF-8 BOM，双击立刻恢复清爽中文！"
+      ]
+    }
+  ]
+}
